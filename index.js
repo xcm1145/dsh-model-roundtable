@@ -13,7 +13,7 @@
  *   member and never appear in the public transcript; nights, votes and results
  *   are resolved here.
  *
- * @module @local/model-group-chat
+ * @module dsh-model-roundtable
  */
 
 import { randomUUID } from 'node:crypto';
@@ -49,7 +49,7 @@ const MAX_IMAGE_BYTES = 12 * 1024 * 1024;
 const IMAGE_TYPES = ['image/png', 'image/jpeg', 'image/webp', 'image/gif'];
 
 /** The package name used to locate this plugin inside a profile. */
-const PACKAGE_NAME = '@local/model-group-chat';
+const PACKAGE_NAME = 'dsh-model-roundtable';
 
 /** This file's own directory, used only for the legacy-data migration. */
 const PACKAGE_DIR = dirname(fileURLToPath(import.meta.url));

@@ -5,11 +5,11 @@
  * the mode slides up a full WeChat-style room with avatars, bubbles and an input
  * bar. Nothing is injected into any Session, so no existing page is disturbed.
  *
- * @module @local/model-group-chat/client
+ * @module dsh-model-roundtable/client
  */
 
 window.__ModuleLoader__.load({
-  id: '@local/model-group-chat',
+  id: 'dsh-model-roundtable',
   factory(require) {
     const React = require('react');
     const el = React.createElement;

@@ -8,7 +8,7 @@
  * That keeps the shape of the room simple — one reply, one optional action —
  * while still letting members search the web and touch files.
  *
- * @module @local/model-group-chat/tools
+ * @module dsh-model-roundtable/tools
  */
 
 import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
