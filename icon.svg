@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <!-- Two speech bubbles sharing one conversation: the group. -->
+  <path d="M5 7.5A2.5 2.5 0 0 1 7.5 5h12A2.5 2.5 0 0 1 22 7.5v7A2.5 2.5 0 0 1 19.5 17H12l-4.5 4v-4A2.5 2.5 0 0 1 5 14.5z" fill="#4f8cc9"/>
+  <path d="M14 17.5A2.5 2.5 0 0 1 16.5 15h10A2.5 2.5 0 0 1 29 17.5v6A2.5 2.5 0 0 1 26.5 26H23v3.6L19 26h-2.5A2.5 2.5 0 0 1 14 23.5z" fill="#2c6693" opacity="0.75"/>
+  <circle cx="10" cy="10.5" r="1.5" fill="#ffffff"/>
+  <circle cx="14.5" cy="10.5" r="1.5" fill="#ffffff"/>
+  <circle cx="19" cy="10.5" r="1.5" fill="#ffffff"/>
+</svg>

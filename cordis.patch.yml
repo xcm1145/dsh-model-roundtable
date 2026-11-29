@@ -1,0 +1,3 @@
+- insert:
+    - id: model-group-chat
+      name: '@local/model-group-chat'

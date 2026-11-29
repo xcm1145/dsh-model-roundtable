@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Model group chat",
+    "description": "Puts two to six models into one chat room that looks and behaves like a messenger. Press “Group chat” in the composer tool row: a full room slides up with a room list on the left, avatars and bubbles in the middle, and an input bar at the bottom. Name the room, describe the task, and pick the models; then message the room. Each member answers in turn in that same room and reads everything said before it, so the models really respond to each other rather than talking past each other. “Keep talking” runs another pass, “Stop” ends one early, and “Delete room” discards it. Nothing is written into any conversation Session: the room owns its own transcript. Each pass costs one model request per member, charged to the provider configured in Settings → Models."
+  },
+  "launcher": { "title": "Group chat", "description": "The composer control that opens the model group chat room." }
+}
