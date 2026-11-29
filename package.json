@@ -1,10 +1,10 @@
 {
-  "name": "@local/model-group-chat",
+  "name": "dsh-model-roundtable",
   "version": "0.4.0",
-  "private": true,
   "type": "module",
-  "description": "Put several models in one chat room: they talk to each other, argue, @ each other, run tools, and play word games.",
+  "description": "Put several models in one shared chat room: they talk to each other, rebut each other, call tools, and play word games. DSH plugin.",
   "license": "MIT",
+  "author": "xcm1145",
   "keywords": [
     "dsh",
     "dsh-plugin",
@@ -40,6 +40,20 @@
     "client": {
       "platform": "web",
       "immediately": true
+    },
+    "install": {
+      "preferred": "tarball",
+      "tarball": "https://github.com/xcm1145/dsh-model-roundtable/archive/refs/heads/main.tar.gz",
+      "zip": "https://github.com/xcm1145/dsh-model-roundtable/archive/refs/heads/main.zip",
+      "git": "https://github.com/xcm1145/dsh-model-roundtable.git"
     }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xcm1145/dsh-model-roundtable.git"
+  },
+  "homepage": "https://github.com/xcm1145/dsh-model-roundtable#readme",
+  "bugs": {
+    "url": "https://github.com/xcm1145/dsh-model-roundtable/issues"
   }
 }
