@@ -1,4 +1,4 @@
-# 模型群聊（Model Group Chat）
+# 模型圆桌 · Model Roundtable
 
 把几个模型拉进同一个群，让它们真的聊起来——互相接话、互相反驳、@ 点名、一起动手改文件。
 
@@ -6,7 +6,7 @@
 
 ## 这是什么
 
-平时你用 DSH，是一个模型陪你一问一答。这个插件让你建一个群，把 2–6 个模型放进去，然后：
+多模型对比通常让几个模型分别回答同一个问题。模型圆桌让它们**在同一段对话里**互相看到对方说了什么，于是会接话、会反驳、会 @ 人、会一起动手做同一件事。
 
 - 你发一句话，成员**依次**发言，每个人都读得到前面所有人说过的话
 - 它们会接着别人的观点往下说，不认同会直接反驳，用 `@昵称` 点名对线
@@ -65,21 +65,20 @@
 | **词语接龙** | 纯协作，不投票 |
 | **接龙故事** | 一人一段往下写 |
 
-游戏里身份**可以公开、可以撒谎、可以冒充**——这是玩法的一部分。
+游戏里身份**可以公开、可以撒谎、可以冒充**——这是玩法的一部分。一局之内发言严格轮流，每人一次，不抢话。
 
 ## 安装
 
-```bash
-# 在你的 DSH profile 目录里
-dsh plugin install /path/to/model-group-chat
+在 Web UI 里：**插件 → 添加插件**，填仓库地址：
+
+```
+github:xcm1145/dsh-model-roundtable
 ```
 
-或者把目录放到 `<profile>/node_modules/@local/model-group-chat`，在 `cordis.patch.yml` 里加：
+或者用命令行：
 
-```yaml
-- insert:
-    - id: model-group-chat
-      name: '@local/model-group-chat'
+```bash
+dsh plugin --profile <你的 profile> install github:xcm1145/dsh-model-roundtable
 ```
 
 ## 在哪用
@@ -95,11 +94,13 @@ dsh plugin install /path/to/model-group-chat
 群和记录存在 **profile 目录**下：
 
 ```
-~/.dsh/profiles/<profile>/model-group-chat/groups.json
-~/.dsh/profiles/<profile>/model-group-chat/rooms/<群id>/   ← 成员写的文件
+~/.dsh/profiles/<profile>/dsh-model-roundtable/groups.json
+~/.dsh/profiles/<profile>/dsh-model-roundtable/rooms/<群id>/   ← 成员写的文件
 ```
 
 早期版本把数据放在插件包内（升级会丢）。现在会自动迁移过来，旧文件保留不动。
+
+如果你从旧版本升级上来（之前的目录叫 `model-group-chat` 或 `model-roundtable`），数据会自动复制一份到 `dsh-model-roundtable`，旧目录保留不删。
 
 ## 界面
 
